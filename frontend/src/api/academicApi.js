@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'https://striking-possibility-production.up.railway.app/api',
+  baseURL: 'https://striking-possibility-production-847e2ad1.up.railway.app/api',
 });
 
 // Students
